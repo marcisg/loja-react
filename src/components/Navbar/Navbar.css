@@ -4,6 +4,9 @@
     align-items: center;
     background-color: var(--vinho-claro);
     padding: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 .navbar-centro {
@@ -108,4 +111,27 @@
 
 .navbar-icones a:hover {
     color: var(--branco);
+}
+
+.navbar-conta {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--rosa-claro);
+    font-size: 1.5rem;
+}
+
+.navbar-conta-links {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar-conta-links a {
+    color: var(--branco);
+    text-decoration: none;
+    font-size: 0.75rem;
+}
+
+.navbar-conta-links a:hover {
+    color: var(--rosa-claro);
 }

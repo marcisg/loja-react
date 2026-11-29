@@ -33,9 +33,13 @@ export function Navbar() {
                 <Link to="/favoritos" aria-label="Favoritos">
                     <FontAwesomeIcon icon={faHeart} />
                 </Link>
-                <Link to="/login" aria-label="Conta">
+                <div className='navbar-conta'>
                     <FontAwesomeIcon icon={faUser} />
-                </Link>
+                    <div className="navbar-conta-links">
+                        <Link to="/login">Entrar</Link>
+                        <Link to="/cadastro">Cadastrar</Link>
+                    </div>
+                </div>
                 <Link to="/carrinho" aria-label="Carrinho">
                     <FontAwesomeIcon icon={faCartShopping} />
                 </Link>

@@ -36,11 +36,15 @@
     color: var(--rosa-claro);
 }
 
+.footer-contato {
+    font-size: 0.875rem;
+}
+
 /*=============================================*/
 /*                 COLUNAS                     */
 /*=============================================*/
 
-.footer-links, .footer-redes {
+.footer-links, .footer-redes, .footer-pagamento {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -66,6 +70,16 @@
 
 .footer-links a:hover {
     color: var(--rosa-claro);
+}
+
+/*=============================================*/
+/*            FORMAS DE PAGAMENTO              */
+/*=============================================*/
+
+.footer-pagamento-icones {
+    display: flex;
+    gap: 12px;
+    font-size: 1.5rem;
 }
 
 /*=============================================*/
