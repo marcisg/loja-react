@@ -1,0 +1,117 @@
+/*=============================================*/
+/*                  PRODUTO                    */
+/*=============================================*/
+
+.produto {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 40px;
+    align-items: start;
+    padding: 24px 40px;
+}
+
+.produto-mensagem {
+    padding: 24px 40px;
+}
+
+/*=============================================*/
+/*                  GALERIA                    */
+/*=============================================*/
+
+.produto-galeria {
+    display: flex;
+    gap: 12px;
+}
+
+.produto-miniaturas {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.produto-miniatura {
+    width: 72px;
+    padding: 0;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    background-color: transparent;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.produto-miniatura img {
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.produto-miniatura.ativa {
+    border-color: var(--rosa);
+}
+
+.produto-imagem {
+    flex: 1;
+    min-width: 0;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+/*=============================================*/
+/*               INFORMAÇÕES                   */
+/*=============================================*/
+
+.produto-info {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.produto-info p {
+    margin: 0;
+}
+
+.produto-categoria {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--cinza);
+}
+
+.produto-nome {
+    margin: 0;
+    font-size: 1.75rem;
+}
+
+.produto-precos {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.produto-preco-antigo {
+    color: var(--cinza);
+    text-decoration: line-through;
+}
+
+.produto-preco {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--vinho-claro);
+}
+
+.produto-desconto {
+    padding: 4px 8px;
+    border-radius: 999px;
+    background-color: var(--rosa);
+    color: var(--branco);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.produto-parcelas {
+    font-size: 0.875rem;
+    color: var(--cinza);
+}
+
+.produto-descricao {
+    line-height: 1.5;
+}

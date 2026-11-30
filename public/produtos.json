@@ -1,0 +1,305 @@
+[
+    {
+        "id": 1,
+        "nome": "Calça Jeans Wide Leg",
+        "categoria": "roupas",
+        "subcategoria": "Calças",
+        "preco": 169.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Azul"
+        ],
+        "tamanhos": [
+            "36",
+            "38",
+            "40",
+            "42",
+            "44"
+        ],
+        "imagens": [
+            "/imagens/calca-jeans.jpg",
+            "/imagens/calca-jeans-2.jpg",
+            "/imagens/calca-jeans-3.jpg",
+            "/imagens/calca-jeans-4.jpg"
+        ],
+        "descricao": "Calça jeans de cintura alta e pernas largas, com barra na altura do tornozelo. Confortável e fácil de combinar."
+    },
+    {
+        "id": 2,
+        "nome": "Coturno Verniz",
+        "categoria": "calcados",
+        "subcategoria": "Botas",
+        "preco": 279.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Preto",
+            "Vinho"
+        ],
+        "tamanhos": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "imagens": [
+            "/imagens/bota-coturno-verniz.jpg",
+            "/imagens/bota-coturno-verniz-2.jpg",
+            "/imagens/bota-coturno-verniz-3.jpg",
+            "/imagens/bota-coturno-verniz-4.jpg"
+        ],
+        "descricao": "Coturno de cano curto em verniz, com cadarço e solado tratorado. Disponível em preto e vinho."
+    },
+    {
+        "id": 3,
+        "nome": "Sandália Rasteira de Couro",
+        "categoria": "calcados",
+        "subcategoria": "Sandálias",
+        "preco": 79.9,
+        "precoOriginal": 99.9,
+        "desconto": 20,
+        "cores": [
+            "Verde-oliva",
+            "Branco"
+        ],
+        "tamanhos": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "imagens": [
+            "/imagens/sandalia-rasteira.jpg",
+            "/imagens/sandalia-rasteira-2.jpg",
+            "/imagens/sandalia-rasteira-3.jpg",
+            "/imagens/sandalia-rasteira-4.jpg"
+        ],
+        "descricao": "Sandália rasteira com tiras de couro cruzadas e palmilha macia. Ideal para os dias quentes."
+    },
+    {
+        "id": 4,
+        "nome": "Scarpin Nude",
+        "categoria": "calcados",
+        "subcategoria": "Saltos",
+        "preco": 179.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Nude"
+        ],
+        "tamanhos": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "imagens": [
+            "/imagens/scarpin-nude.jpg",
+            "/imagens/scarpin-nude-2.jpg",
+            "/imagens/scarpin-nude-3.jpg",
+            "/imagens/scarpin-nude-4.jpg"
+        ],
+        "descricao": "Scarpin de bico fino e salto alto na cor nude, que alonga a silhueta e combina com tudo."
+    },
+    {
+        "id": 5,
+        "nome": "Scarpin Salto Fino",
+        "categoria": "calcados",
+        "subcategoria": "Saltos",
+        "preco": 159.9,
+        "precoOriginal": 199.9,
+        "desconto": 20,
+        "cores": [
+            "Preto",
+            "Caramelo"
+        ],
+        "tamanhos": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "imagens": [
+            "/imagens/scarpin-salto-fino.jpg",
+            "/imagens/scarpin-salto-fino-2.jpg",
+            "/imagens/scarpin-salto-fino-3.jpg",
+            "/imagens/scarpin-salto-fino-4.jpg"
+        ],
+        "descricao": "Scarpin clássico de bico fino e salto agulha, em couro sintético. Disponível em preto e caramelo."
+    },
+    {
+        "id": 6,
+        "nome": "Tênis Casual Branco",
+        "categoria": "calcados",
+        "subcategoria": "Tênis",
+        "preco": 299.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Branco"
+        ],
+        "tamanhos": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "imagens": [
+            "/imagens/tenis-casual-branco.jpg",
+            "/imagens/tenis-casual-branco-2.jpg",
+            "/imagens/tenis-casual-branco-3.jpg",
+            "/imagens/tenis-casual-branco-4.jpg"
+        ],
+        "descricao": "Tênis casual todo branco com amortecimento no solado. Confortável para o dia inteiro."
+    },
+    {
+        "id": 7,
+        "nome": "Tênis Esportivo Preto",
+        "categoria": "calcados",
+        "subcategoria": "Tênis",
+        "preco": 174.9,
+        "precoOriginal": 249.9,
+        "desconto": 30,
+        "cores": [
+            "Preto"
+        ],
+        "tamanhos": [
+            "34",
+            "35",
+            "36",
+            "37",
+            "38",
+            "39"
+        ],
+        "imagens": [
+            "/imagens/tenis-esportivo-preto.jpg",
+            "/imagens/tenis-esportivo-preto-2.jpg",
+            "/imagens/tenis-esportivo-preto-3.jpg",
+            "/imagens/tenis-esportivo-preto-4.jpg"
+        ],
+        "descricao": "Tênis esportivo leve, com cabedal em tecido respirável e cadarço coral. Ótimo para treinos e caminhadas."
+    },
+    {
+        "id": 8,
+        "nome": "Bolsa de Ombro Marrom",
+        "categoria": "acessorios",
+        "subcategoria": "Bolsas",
+        "preco": 189.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Marrom"
+        ],
+        "tamanhos": [
+            "Único"
+        ],
+        "imagens": [
+            "/imagens/bolsa-de-ombro-marrom.jpg",
+            "/imagens/bolsa-de-ombro-marrom-2.jpg",
+            "/imagens/bolsa-de-ombro-marrom-3.jpg",
+            "/imagens/bolsa-de-ombro-marrom-4.jpg"
+        ],
+        "descricao": "Bolsa de ombro em couro sintético marrom, com alça regulável e fechamento por aba."
+    },
+    {
+        "id": 9,
+        "nome": "Boné Básico Jeans",
+        "categoria": "acessorios",
+        "subcategoria": "Bonés e chapéus",
+        "preco": 59.9,
+        "precoOriginal": 79.9,
+        "desconto": 25,
+        "cores": [
+            "Azul-claro"
+        ],
+        "tamanhos": [
+            "Único"
+        ],
+        "imagens": [
+            "/imagens/bone-basico-jeans.jpg",
+            "/imagens/bone-basico-jeans-2.jpg",
+            "/imagens/bone-basico-jeans-3.jpg",
+            "/imagens/bone-basico-jeans-4.jpg"
+        ],
+        "descricao": "Boné de jeans claro com aba curva e regulagem atrás. O toque casual que faltava no look."
+    },
+    {
+        "id": 10,
+        "nome": "Cinto de Couro Preto",
+        "categoria": "acessorios",
+        "subcategoria": "Cintos",
+        "preco": 79.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Preto"
+        ],
+        "tamanhos": [
+            "P",
+            "M",
+            "G"
+        ],
+        "imagens": [
+            "/imagens/cinto-de-couro-preto.jpg",
+            "/imagens/cinto-de-couro-preto-2.jpg",
+            "/imagens/cinto-de-couro-preto-3.jpg",
+            "/imagens/cinto-de-couro-preto-4.jpg"
+        ],
+        "descricao": "Cinto de couro preto com fivela prateada. Clássico, combina com calça jeans e de alfaiataria."
+    },
+    {
+        "id": 11,
+        "nome": "Colar Delicado Dourado",
+        "categoria": "acessorios",
+        "subcategoria": "Bijuterias",
+        "preco": 39.9,
+        "precoOriginal": 49.9,
+        "desconto": 20,
+        "cores": [
+            "Dourado"
+        ],
+        "tamanhos": [
+            "Único"
+        ],
+        "imagens": [
+            "/imagens/colar-delicado-dourado.jpg",
+            "/imagens/colar-delicado-dourado-2.jpg",
+            "/imagens/colar-delicado-dourado-3.jpg",
+            "/imagens/colar-delicado-dourado-4.jpg"
+        ],
+        "descricao": "Colar de corrente fina dourada, delicado para usar sozinho ou junto com outros colares."
+    },
+    {
+        "id": 12,
+        "nome": "Óculos de Sol Gatinho",
+        "categoria": "acessorios",
+        "subcategoria": "Óculos de sol",
+        "preco": 149.9,
+        "precoOriginal": null,
+        "desconto": 0,
+        "cores": [
+            "Preto"
+        ],
+        "tamanhos": [
+            "Único"
+        ],
+        "imagens": [
+            "/imagens/oculos-de-sol-gatinho.jpg",
+            "/imagens/oculos-de-sol-gatinho-2.jpg",
+            "/imagens/oculos-de-sol-gatinho-3.jpg",
+            "/imagens/oculos-de-sol-gatinho-4.jpg"
+        ],
+        "descricao": "Óculos de sol com armação preta no formato gatinho e proteção UV400."
+    }
+]

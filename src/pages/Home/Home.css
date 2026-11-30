@@ -1,0 +1,30 @@
+/*=============================================*/
+/*                   HOME                      */
+/*=============================================*/
+
+.home {
+    padding: 24px 40px;
+}
+
+.home-titulo {
+    margin: 0 0 16px;
+    font-family: var(--fonte-marca);
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+}
+
+.home-erro {
+    color: var(--erro);
+}
+
+/*=============================================*/
+/*                  GRADE                      */
+/*=============================================*/
+
+.home-grade {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 24px;
+}

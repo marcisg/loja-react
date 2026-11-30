@@ -1,0 +1,75 @@
+/*=============================================*/
+/*                   CARD                      */
+/*=============================================*/
+
+.card {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--branco);
+    border-radius: 12px;
+    overflow: hidden;
+    color: var(--texto);
+    text-decoration: none;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+/*=============================================*/
+/*                  IMAGEM                     */
+/*=============================================*/
+
+.card-imagem {
+    position: relative;
+}
+
+.card-imagem img {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+}
+
+.card-desconto {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    background-color: var(--rosa);
+    color: var(--branco);
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+/*=============================================*/
+/*                INFORMAÇÕES                  */
+/*=============================================*/
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding: 12px;
+}
+
+.card-info p {
+    margin: 0;
+}
+
+.card-nome {
+    font-size: 0.875rem;
+}
+
+.card-preco-antigo {
+    font-size: 0.75rem;
+    color: var(--cinza);
+    text-decoration: line-through;
+}
+
+.card-preco {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--vinho-claro);
+}
