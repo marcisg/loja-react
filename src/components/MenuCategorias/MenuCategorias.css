@@ -1,0 +1,82 @@
+/*=============================================*/
+/*                   MENU                      */
+/*=============================================*/
+
+.menu {
+    position: relative;
+}
+
+.menu-botao {
+    border: none;
+    background-color: transparent;
+    color: var(--branco);
+    font-size: 1rem;
+    cursor: pointer;
+    padding: 4px;
+}
+
+.menu-botao:hover {
+    color: var(--rosa-claro);
+}
+
+/*=============================================*/
+/*                  PAINEL                     */
+/*=============================================*/
+
+.menu-painel {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 20;
+    min-width: 220px;
+    margin: 8px 0 0;
+    padding: 8px 0;
+    list-style: none;
+    background-color: var(--branco);
+    border-radius: 8px;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.menu-categoria {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 16px;
+    border: none;
+    background-color: transparent;
+    color: var(--texto);
+    font: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-align: left;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.menu-categoria:hover {
+    background-color: var(--rosa-suave);
+}
+
+/*=============================================*/
+/*                 SUBMENU                     */
+/*=============================================*/
+
+.menu-submenu {
+    margin: 0;
+    padding: 0 0 8px;
+    list-style: none;
+}
+
+.menu-submenu a {
+    display: block;
+    padding: 6px 16px 6px 32px;
+    color: var(--cinza);
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.menu-submenu a:hover {
+    color: var(--vinho-claro);
+    background-color: var(--rosa-suave);
+}

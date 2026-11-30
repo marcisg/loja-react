@@ -1,0 +1,41 @@
+/*=============================================*/
+/*                  CAMPO                      */
+/*=============================================*/
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.campo-label {
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.campo-input {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background-color: var(--branco);
+    font: inherit;
+}
+
+.campo-input:focus {
+    outline: 2px solid var(--rosa-claro);
+    border-color: var(--rosa);
+}
+
+/*=============================================*/
+/*                   ERRO                      */
+/*=============================================*/
+
+.campo-input-erro {
+    border-color: var(--erro);
+}
+
+.campo-erro {
+    font-size: 0.75rem;
+    color: var(--erro);
+}

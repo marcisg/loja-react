@@ -1,0 +1,12 @@
+/*=============================================*/
+/*                PROMOÇÕES                    */
+/*=============================================*/
+
+.promocoes-aviso {
+    margin: 0 0 24px;
+    padding: 12px 16px;
+    border-radius: 8px;
+    background-color: var(--rosa-suave);
+    color: var(--vinho-claro);
+    font-weight: 600;
+}

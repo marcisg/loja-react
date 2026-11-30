@@ -1,0 +1,118 @@
+/*=============================================*/
+/*                  PÁGINA                     */
+/*=============================================*/
+
+.carrinho-pagina {
+    padding: 24px 40px;
+}
+
+.carrinho-titulo {
+    margin: 0 0 16px;
+    font-family: var(--fonte-marca);
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+}
+
+.carrinho-vazio {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.carrinho-vazio p {
+    margin: 0;
+    color: var(--cinza);
+}
+
+/*=============================================*/
+/*                 CARRINHO                    */
+/*=============================================*/
+
+.carrinho {
+    display: grid;
+    grid-template-columns: 1fr 320px;
+    gap: 32px;
+    align-items: start;
+}
+
+.carrinho-lista {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.carrinho-limpar {
+    align-self: flex-start;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: var(--erro);
+    font: inherit;
+    font-size: 0.875rem;
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+/*=============================================*/
+/*                  RESUMO                     */
+/*=============================================*/
+
+.carrinho-resumo {
+    position: sticky;
+    top: 140px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 20px;
+    background-color: var(--branco);
+    border-radius: 12px;
+}
+
+.carrinho-resumo-titulo {
+    margin: 0 0 4px;
+    font-size: 1.125rem;
+}
+
+.carrinho-linha {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+}
+
+.carrinho-desconto {
+    color: var(--sucesso);
+}
+
+.carrinho-total {
+    padding-top: 12px;
+    border-top: 1px solid var(--borda);
+    font-size: 1.125rem;
+    font-weight: 700;
+}
+
+.carrinho-aviso {
+    margin: 0;
+    font-size: 0.75rem;
+    color: var(--cinza);
+}
+
+/*=============================================*/
+/*                 CELULAR                     */
+/*=============================================*/
+
+@media (max-width: 768px) {
+    .carrinho-pagina {
+        padding: 16px;
+    }
+
+    .carrinho {
+        grid-template-columns: 1fr;
+    }
+
+    .carrinho-resumo {
+        position: static;
+    }
+}

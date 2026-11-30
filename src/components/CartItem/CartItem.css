@@ -1,0 +1,125 @@
+/*=============================================*/
+/*                   ITEM                      */
+/*=============================================*/
+
+.item {
+    display: grid;
+    grid-template-columns: 80px 1fr auto auto auto;
+    align-items: center;
+    gap: 16px;
+    padding: 12px;
+    background-color: var(--branco);
+    border-radius: 12px;
+}
+
+.item p {
+    margin: 0;
+}
+
+.item-imagem img {
+    width: 80px;
+    aspect-ratio: 3 / 4;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/*=============================================*/
+/*                INFORMAÇÕES                  */
+/*=============================================*/
+
+.item-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.item-nome {
+    color: var(--texto);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.item-nome:hover {
+    color: var(--vinho-claro);
+}
+
+.item-opcoes {
+    font-size: 0.75rem;
+    color: var(--cinza);
+}
+
+.item-preco {
+    font-size: 0.875rem;
+}
+
+/*=============================================*/
+/*                QUANTIDADE                   */
+/*=============================================*/
+
+.item-quantidade {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--borda);
+    border-radius: 999px;
+}
+
+.item-quantidade button {
+    width: 32px;
+    height: 32px;
+    border: none;
+    background-color: transparent;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.item-quantidade button:disabled {
+    color: var(--borda);
+    cursor: default;
+}
+
+.item-quantidade span {
+    min-width: 24px;
+    text-align: center;
+}
+
+.item-total {
+    min-width: 90px;
+    font-weight: 700;
+    text-align: right;
+}
+
+.item-remover {
+    border: none;
+    background-color: transparent;
+    color: var(--cinza);
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+.item-remover:hover {
+    color: var(--erro);
+}
+
+/*=============================================*/
+/*                 CELULAR                     */
+/*=============================================*/
+
+@media (max-width: 600px) {
+    .item {
+        grid-template-columns: 64px 1fr auto;
+        gap: 8px 12px;
+    }
+
+    .item-imagem {
+        grid-row: span 2;
+    }
+
+    .item-imagem img {
+        width: 64px;
+    }
+
+    .item-total {
+        min-width: 0;
+        text-align: left;
+    }
+}

@@ -115,3 +115,86 @@
 .produto-descricao {
     line-height: 1.5;
 }
+
+/*=============================================*/
+/*                  OPÇÕES                     */
+/*=============================================*/
+
+.produto-opcoes-titulo {
+    margin-bottom: 8px;
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.produto-opcoes-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.produto-opcao {
+    min-width: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background-color: var(--branco);
+    font: inherit;
+    font-size: 0.875rem;
+    cursor: pointer;
+}
+
+.produto-opcao.ativa {
+    border-color: var(--vinho-claro);
+    background-color: var(--vinho-claro);
+    color: var(--branco);
+}
+
+/*=============================================*/
+/*                  COMPRAR                    */
+/*=============================================*/
+
+.produto-comprar {
+    width: 100%;
+}
+
+.produto-erro {
+    color: var(--erro);
+    font-size: 0.875rem;
+}
+
+.produto-adicionado {
+    color: var(--sucesso);
+    font-weight: 600;
+}
+
+.produto-adicionado a {
+    color: var(--vinho-claro);
+}
+
+/*=============================================*/
+/*                 CELULAR                     */
+/*=============================================*/
+
+@media (max-width: 768px) {
+    .produto {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+        padding: 16px;
+    }
+
+    .produto-mensagem {
+        padding: 16px;
+    }
+
+    .produto-galeria {
+        flex-direction: column-reverse;
+    }
+
+    .produto-miniaturas {
+        flex-direction: row;
+    }
+
+    .produto-miniatura {
+        width: 56px;
+    }
+}

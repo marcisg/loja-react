@@ -1,0 +1,10 @@
+/*=============================================*/
+/*                   LOGIN                     */
+/*=============================================*/
+
+.login-aviso {
+    padding: 12px;
+    border-radius: 8px;
+    background-color: var(--rosa-suave);
+    font-size: 0.875rem;
+}

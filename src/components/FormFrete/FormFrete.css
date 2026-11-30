@@ -1,0 +1,40 @@
+/*=============================================*/
+/*                  FRETE                      */
+/*=============================================*/
+
+.frete {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.frete-titulo {
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.frete-linha {
+    display: flex;
+    gap: 8px;
+}
+
+.frete-campo {
+    flex: 1;
+    min-width: 0;
+    padding: 10px 12px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    font: inherit;
+}
+
+.frete-erro {
+    color: var(--erro);
+    font-size: 0.875rem;
+}
+
+.frete-resultado {
+    padding: 10px 12px;
+    border-radius: 8px;
+    background-color: var(--rosa-suave);
+    font-size: 0.875rem;
+}

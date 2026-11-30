@@ -1,0 +1,19 @@
+/*=============================================*/
+/*                 CADASTRO                    */
+/*=============================================*/
+
+.cadastro-dupla {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 16px;
+}
+
+/*=============================================*/
+/*                 CELULAR                     */
+/*=============================================*/
+
+@media (max-width: 600px) {
+    .cadastro-dupla {
+        grid-template-columns: minmax(0, 1fr);
+    }
+}

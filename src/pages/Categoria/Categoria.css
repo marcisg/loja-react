@@ -1,0 +1,46 @@
+/*=============================================*/
+/*                 FILTROS                     */
+/*=============================================*/
+
+.categoria-filtros {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 24px;
+}
+
+.categoria-filtro {
+    padding: 6px 14px;
+    border: 1px solid var(--rosa-claro);
+    border-radius: 999px;
+    background-color: var(--branco);
+    color: var(--vinho-claro);
+    font-size: 0.875rem;
+    text-decoration: none;
+}
+
+.categoria-filtro:hover {
+    background-color: var(--rosa-suave);
+}
+
+.categoria-filtro.ativo {
+    background-color: var(--vinho-claro);
+    border-color: var(--vinho-claro);
+    color: var(--branco);
+}
+
+/*=============================================*/
+/*                 CELULAR                     */
+/*=============================================*/
+
+@media (max-width: 600px) {
+    .categoria-filtros {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        padding-bottom: 4px;
+    }
+
+    .categoria-filtro {
+        white-space: nowrap;
+    }
+}

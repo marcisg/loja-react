@@ -31,3 +31,128 @@ img {
     max-width: 100%;
     display: block;
 }
+
+/*=============================================*/
+/*         BOTÕES (usados no site todo)        */
+/*=============================================*/
+
+.botao {
+    display: inline-block;
+    padding: 12px 24px;
+    border: none;
+    border-radius: 999px;
+    background-color: var(--vinho-claro);
+    color: var(--branco);
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao:hover {
+    background-color: var(--vinho);
+}
+
+.botao-secundario {
+    display: inline-block;
+    padding: 10px 20px;
+    border: 1px solid var(--vinho-claro);
+    border-radius: 999px;
+    background-color: transparent;
+    color: var(--vinho-claro);
+    font: inherit;
+    font-weight: 600;
+    text-align: center;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.botao-secundario:hover {
+    background-color: var(--rosa-suave);
+}
+
+/*=============================================*/
+/*      FORMULÁRIOS (login e cadastro)         */
+/*=============================================*/
+
+.formulario-pagina {
+    padding: 24px 16px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    max-width: 480px;
+    margin: 0 auto;
+    padding: 32px;
+    background-color: var(--branco);
+    border-radius: 16px;
+}
+
+.formulario p {
+    margin: 0;
+}
+
+.formulario-titulo {
+    margin: 0;
+    font-family: var(--fonte-marca);
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+}
+
+.formulario-erro {
+    color: var(--erro);
+    font-size: 0.875rem;
+}
+
+.formulario-rodape {
+    font-size: 0.875rem;
+    text-align: center;
+}
+
+.formulario-rodape a {
+    color: var(--vinho-claro);
+    font-weight: 600;
+}
+
+@media (max-width: 600px) {
+    .formulario {
+        padding: 20px;
+    }
+}
+
+/*=============================================*/
+/*   PÁGINAS DE LISTA (categoria, promoções,   */
+/*   busca)                                    */
+/*=============================================*/
+
+.pagina {
+    padding: 24px 40px;
+}
+
+.pagina-titulo {
+    margin: 0 0 16px;
+    font-family: var(--fonte-marca);
+    font-size: 1.5rem;
+    font-weight: 400;
+    text-transform: uppercase;
+    color: var(--vinho-claro);
+}
+
+.pagina-mensagem {
+    color: var(--cinza);
+}
+
+.pagina-erro {
+    color: var(--erro);
+}
+
+@media (max-width: 600px) {
+    .pagina {
+        padding: 16px;
+    }
+}

@@ -1,30 +1,148 @@
 /*=============================================*/
-/*                   HOME                      */
+/*                  BANNER                     */
 /*=============================================*/
 
-.home {
-    padding: 24px 40px;
+.home-banner {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    min-height: 300px;
+    padding: 40px 24px 56px;
+    background-color: var(--rosa-claro);
+    color: var(--vinho);
+    text-align: center;
 }
 
-.home-titulo {
-    margin: 0 0 16px;
+.home-banner-chamada {
+    margin: 0;
     font-family: var(--fonte-marca);
-    font-size: 1.5rem;
-    font-weight: 400;
+    font-size: 0.875rem;
     text-transform: uppercase;
+}
+
+.home-banner-titulo {
+    margin: 0;
+    font-family: var(--fonte-marca);
+    font-size: 2.5rem;
+    font-weight: 400;
+}
+
+/*=============================================*/
+/*            PONTINHOS DO BANNER              */
+/*=============================================*/
+
+.home-banner-pontos {
+    position: absolute;
+    bottom: 16px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 8px;
+}
+
+.home-banner-ponto {
+    width: 14px;
+    height: 14px;
+    padding: 0;
+    border: 2px solid var(--branco);
+    border-radius: 50%;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.home-banner-ponto.ativo {
+    background-color: var(--rosa);
+}
+
+/*=============================================*/
+/*                BENEFÍCIOS                   */
+/*=============================================*/
+
+.home-beneficios {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0 0 32px;
+    padding: 16px;
+    list-style: none;
+    background-color: var(--branco);
+    border-radius: 12px;
+}
+
+.home-beneficios li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+}
+
+.home-beneficios svg {
+    color: var(--rosa);
+    font-size: 1.25rem;
+}
+
+/*=============================================*/
+/*                  SEÇÕES                     */
+/*=============================================*/
+
+.home-secao {
+    margin-bottom: 40px;
+}
+
+.home-secao-topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 16px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rosa-claro);
+}
+
+.home-secao-topo .pagina-titulo {
+    margin: 0;
+}
+
+.home-ver-mais {
     color: var(--vinho-claro);
+    font-size: 0.875rem;
+    font-weight: 600;
 }
 
-.home-erro {
-    color: var(--erro);
+.home-ordenar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.875rem;
+}
+
+.home-ordenar select {
+    padding: 6px 10px;
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    background-color: var(--branco);
+    font: inherit;
 }
 
 /*=============================================*/
-/*                  GRADE                      */
+/*                 CELULAR                     */
 /*=============================================*/
 
-.home-grade {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-    gap: 24px;
+@media (max-width: 600px) {
+    .home-banner {
+        min-height: 220px;
+    }
+
+    .home-banner-titulo {
+        font-size: 1.75rem;
+    }
+
+    .home-beneficios {
+        flex-direction: column;
+    }
 }
