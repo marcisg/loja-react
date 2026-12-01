@@ -31,6 +31,7 @@ export function CartItem({ item, onAlterarQuantidade, onRemover }) {
                     type="button"
                     aria-label="Aumentar quantidade"
                     onClick={() => onAlterarQuantidade(item.chave, item.quantidade + 1)}
+                    
                 >
                     +
                 </button>
@@ -42,8 +43,13 @@ export function CartItem({ item, onAlterarQuantidade, onRemover }) {
                 type="button"
                 className="item-remover"
                 aria-label={`Remover ${item.nome}`}
-                onClick={() => onRemover(item.chave)}
+                onClick={() =>{ 
+                    confirm(`Tem certeza que deseja remover ${item.nome} do carrinho?`) &&
+                    onRemover(item.chave)
+                }}
             >
+
+                
                 <FontAwesomeIcon icon={faTrashCan} />
             </button>
         </div>

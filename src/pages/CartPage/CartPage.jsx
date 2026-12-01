@@ -17,6 +17,13 @@ function CartPage() {
     const freteGratis = total >= 299
 
     function finalizarCompra() {
+
+        //funcao para validar se passou de 100, caso passou nao pode fechar a compra
+        if(total < 100){
+            alert("O valor do pedido não pode ser maior que R$100,00. Por favor, remova alguns itens do carrinho.")
+            return
+        }
+
         if (!usuario) {
             navigate('/login', { state: { voltarPara: '/carrinho' } })
             return
