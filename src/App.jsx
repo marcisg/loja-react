@@ -8,6 +8,7 @@ import Cadastro from './pages/Cadastro/Cadastro.jsx'
 import Categoria from './pages/Categoria/Categoria.jsx'
 import Promocoes from './pages/Promocoes/Promocoes.jsx'
 import Busca from './pages/Busca/Busca.jsx'
+import NaoEncontrado from './pages/NaoEncontrado/NaoEncontrado.jsx'
 import './App.css'
 
 function App() {
@@ -22,6 +23,7 @@ function App() {
                 <Route path="/categoria/:nome" element={<Categoria />} />
                 <Route path="/promocoes" element={<Promocoes />} />
                 <Route path="/busca" element={<Busca />} />
+                <Route path="*" element={<NaoEncontrado />} />
             </Route>
         </Routes>
     )

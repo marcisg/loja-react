@@ -43,10 +43,11 @@ export function CartItem({ item, onAlterarQuantidade, onRemover }) {
                 type="button"
                 className="item-remover"
                 aria-label={`Remover ${item.nome}`}
-                onClick={() =>{ 
+                onClick={() => onRemover(item.chave)}
+                /*onClick={() =>{ 
                     confirm(`Tem certeza que deseja remover ${item.nome} do carrinho?`) &&
                     onRemover(item.chave)
-                }}
+                }}*/
             >
 
                 
